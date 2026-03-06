@@ -1,0 +1,40 @@
+{
+  "events": [
+    {
+      "id": 1,
+      "title": "React Workshop",
+      "date": "2026-03-10",
+      "location": "ESPRIT"
+    },
+    {
+      "id": 2,
+      "title": "Spring Boot Training",
+      "date": "2026-03-15",
+      "location": "Online"
+    },
+    {
+      "title": "HH",
+      "date": "2026-02-03",
+      "location": "Bruxelles",
+      "id": 3
+    },
+    {
+      "title": "haythem",
+      "date": "2026-02-04",
+      "location": "djebba",
+      "id": 4
+    },
+    {
+      "title": "haythem",
+      "date": "2026-02-28",
+      "location": "Bruxelles",
+      "id": 5
+    },
+    {
+      "title": "bebj",
+      "date": "2026-03-08",
+      "location": "djebba",
+      "id": 6
+    }
+  ]
+}

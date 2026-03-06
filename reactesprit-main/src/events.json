@@ -1,0 +1,29 @@
+[
+  {
+    "name": "Soirée Gaming",
+    "description": "Tournoi FIFA & Valorant toute la nuit !",
+    "image": "placeholder.jpg",
+    "price": 15,
+    "nbTickets": 80,
+    "nbParticipants": 12,
+    "like": false
+  },
+  {
+    "name": "Conférence IA",
+    "description": "Le futur de l'intelligence artificielle à ESPRIT",
+    "image": "placeholder.jpg",
+    "price": 0,
+    "nbTickets": 120,
+    "nbParticipants": 45,
+    "like": false
+  },
+  {
+    "name": "Hackathon 2026",
+    "description": "48h pour changer le monde (ou presque)",
+    "image": "placeholder.jpg",
+    "price": 10,
+    "nbTickets": 0,
+    "nbParticipants": 98,
+    "like": false
+  }
+]
